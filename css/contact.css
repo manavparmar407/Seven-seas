@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Anton&family=Cookie&family=Poppins:wght@600&display=swap');
+
+:root {
+    --bg-text-shadow: 0 2px 4px rgb(13 0 77 / 8%), 0 3px 6px rgb(13 0 77 / 8%), 0 8px 16px rgb(13 0 77 / 8%);
+    --bg-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.621);
+}
+*::-webkit-scrollbar{
+    width: .4rem;
+}
+*::-webkit-scrollbar-track{
+    background: rgb(6, 6, 44);
+}
+*::-webkit-scrollbar-thumb{
+    background: #0040ff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+nav{
+   margin-top: -680px;
+    position: fixed;
+    height: 60px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.279);
+    z-index: 200;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 100px;
+}
+
+nav ul{
+    width: 500px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 15px;
+    color: black;
+}
+
+ul li a{
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+ul li{
+    color: black;
+    text-decoration: none;
+    list-style: none;
+    cursor: pointer;
+}
+
+ul li:hover::after{
+    content: "";
+    position: absolute;
+    display: flex;
+    width: 30px;
+    height: 3px;
+    background-color: black;
+    transition: ease 2s;
+}
+
+ul li a:hover{
+    color: black;
+}
+
+.logo {
+    height: 300%;
+    display: flex;
+    justify-content: center;
+}
+.logo .sevenseas {
+    height: 160px;
+}
+
+
+body {
+    background: url("image/halll.jpg") center/cover no-repeat;
+   font-family: Arial, sans-serif;
+   margin: 0;
+   padding: 0;
+   background-color: #00A2FF;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+}
+
+.contact-form-container {
+   background-color: #333;
+   padding: 20px;
+   border-radius: 10px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+   max-width: 400px;
+   width: 100%;
+   color: #fff;
+}
+
+.contact-form h2 {
+   text-align: center;
+   margin-bottom: 20px;
+   text-transform: capitalize;
+}
+
+.form-group {
+   margin-bottom: 15px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+   width: 100%;
+   padding: 10px;
+   border: none;
+   border-bottom: 1px solid #ccc;
+   background: none;
+   color: #fff;
+   font-size: 16px;
+   outline: none;
+}
+
+.form-group input[type="text"]::placeholder,
+.form-group input[type="email"]::placeholder,
+.form-group textarea::placeholder {
+   color: #aaa;
+}
+
+.form-group button {
+   width: 100%;
+   padding: 10px;
+   background-color: #00A2FF;
+   color: #fff;
+   border: none;
+   border-radius: 5px;
+   font-size: 16px;
+   cursor: pointer;
+   font-weight: bold;
+}
+
+.form-group button:hover {
+   background-color: #008CBA;
+}
+
+
+/* responsive stuff */
+
+@media(max-width: 30rem){
+   nav{
+       justify-content: center;
+       position: relative;
+       background-color: #96a8f88c;
+   }
+   nav ul{
+       display: none;
+   }
